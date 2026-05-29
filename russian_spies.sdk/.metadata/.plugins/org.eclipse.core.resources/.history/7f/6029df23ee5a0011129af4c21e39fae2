@@ -1,0 +1,82 @@
+#include "xgpio.h"
+#include "xil_printf.h"
+#include "xparameters.h"
+#include "xil_io.h"
+
+#define CUSTOM_IP_BASE XPAR_CUSTOM_AXI_IP_0_S00_AXI_BASEADDR
+
+#define B2B_UART_BASE XPAR_BOARD_TO_BOARD_TX_RX_0_S00_AXI_BASEADDR
+
+#define CHAR_REG   0x00
+#define KEY_REG    0x04
+#define OUT_REG    0x08
+
+#define TX_DATA_REG     0x00
+#define TX_START_REG    0x04
+#define TX_STATUS_REG   0x08
+#define RX_DATA_REG     0x0C
+#define RX_STATUS_REG   0x10
+#define RX_CLEAR_REG    0x14
+
+
+
+u8 encrypt_or_decrypt_byte(u8 input, u8 key)
+{
+    Xil_Out32(CUSTOM_IP_BASE + CHAR_REG, input);
+    Xil_Out32(CUSTOM_IP_BASE + KEY_REG, key);
+
+    return Xil_In32(CUSTOM_IP_BASE + OUT_REG) & 0xFF;
+}
+
+void uart_send_byte(u8 data)
+{
+    while (Xil_In32(B2B_UART_BASE + TX_STATUS_REG) & 0x1);
+
+    Xil_Out32(B2B_UART_BASE + TX_DATA_REG, data);
+
+    Xil_Out32(B2B_UART_BASE + TX_START_REG, 1);
+    Xil_Out32(B2B_UART_BASE + TX_START_REG, 0);
+
+    while (Xil_In32(B2B_UART_BASE + TX_STATUS_REG) & 0x1);
+}
+
+u8 uart_receive_byte()
+{
+    while ((Xil_In32(B2B_UART_BASE + RX_STATUS_REG) & 0x1) == 0);
+
+    u8 data = Xil_In32(B2B_UART_BASE + RX_DATA_REG) & 0xFF;
+
+    Xil_Out32(B2B_UART_BASE + RX_CLEAR_REG, 1);
+    Xil_Out32(B2B_UART_BASE + RX_CLEAR_REG, 0);
+
+    return data;
+}
+
+int main()
+{
+	xil_printf("UART loopback debug\r\n");
+
+	u8 tests[] = {0x00, 0x55, 0xAA, 0x69};
+
+	for (int i = 0; i < 4; i++)
+	{
+	    Xil_Out32(B2B_UART_BASE + RX_CLEAR_REG, 1);
+	    Xil_Out32(B2B_UART_BASE + RX_CLEAR_REG, 0);
+
+	    xil_printf("Before send: TX_STATUS=%08x RX_STATUS=%08x RX_DATA=%02x\r\n",
+	        Xil_In32(B2B_UART_BASE + TX_STATUS_REG),
+	        Xil_In32(B2B_UART_BASE + RX_STATUS_REG),
+	        Xil_In32(B2B_UART_BASE + RX_DATA_REG) & 0xFF);
+
+	    uart_send_byte(tests[i]);
+
+	    xil_printf("After send:  TX_STATUS=%08x RX_STATUS=%08x RX_DATA=%02x\r\n",
+	        Xil_In32(B2B_UART_BASE + TX_STATUS_REG),
+	        Xil_In32(B2B_UART_BASE + RX_STATUS_REG),
+	        Xil_In32(B2B_UART_BASE + RX_DATA_REG) & 0xFF);
+
+	    u8 r = uart_receive_byte();
+
+	    xil_printf("sent %02x, received %02x\r\n\r\n", tests[i], r);
+	}
+}

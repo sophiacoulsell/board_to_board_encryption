@@ -1,0 +1,12 @@
+vhdl xil_defaultlib  \
+"../../../bd/vladimir_putin/ip/vladimir_putin_microblaze_0_0/sim/vladimir_putin_microblaze_0_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_mdm_1_0/sim/vladimir_putin_mdm_1_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_rst_clk_wiz_1_100M_0/sim/vladimir_putin_rst_clk_wiz_1_100M_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_axi_gpio_0_0/sim/vladimir_putin_axi_gpio_0_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_axi_uartlite_0_0/sim/vladimir_putin_axi_uartlite_0_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_dlmb_v10_0/sim/vladimir_putin_dlmb_v10_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_ilmb_v10_0/sim/vladimir_putin_ilmb_v10_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_dlmb_bram_if_cntlr_0/sim/vladimir_putin_dlmb_bram_if_cntlr_0.vhd" \
+"../../../bd/vladimir_putin/ip/vladimir_putin_ilmb_bram_if_cntlr_0/sim/vladimir_putin_ilmb_bram_if_cntlr_0.vhd" \
+
+nosort

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# 
+# Start of session at: Wed May 20 10:09:55 2026
+# Process ID: 19580
+# Current directory: C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/webtalk
+# Command line: wbtcv.exe -mode batch -source sdk_webtalk.tcl
+# Log file: C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/webtalk/webtalk.log
+# Journal file: C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/webtalk\webtalk.jou
+#-----------------------------------------------------------
+source sdk_webtalk.tcl

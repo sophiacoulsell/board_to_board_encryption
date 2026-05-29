@@ -1,0 +1,392 @@
+
+*** Running vivado
+    with args -log vladimir_putin_board_to_board_tx_rx_0_1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source vladimir_putin_board_to_board_tx_rx_0_1.tcl
+
+
+****** Vivado v2018.2 (64-bit)
+  **** SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+  **** IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source vladimir_putin_board_to_board_tx_rx_0_1.tcl -notrace
+Command: synth_design -top vladimir_putin_board_to_board_tx_rx_0_1 -part xc7a35tcpg236-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 24444 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 471.078 ; gain = 99.504
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'vladimir_putin_board_to_board_tx_rx_0_1' [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ip/vladimir_putin_board_to_board_tx_rx_0_1/synth/vladimir_putin_board_to_board_tx_rx_0_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'board_to_board_tx_rx_v1_0' [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0.v:4]
+	Parameter C_S00_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S00_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'board_to_board_tx_rx_v1_0_S00_AXI' [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:4]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+	Parameter ADDR_LSB bound to: 2 - type: integer 
+	Parameter OPT_MEM_ADDR_BITS bound to: 2 - type: integer 
+INFO: [Synth 8-226] default block is never used [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:240]
+INFO: [Synth 8-226] default block is never used [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:413]
+INFO: [Synth 8-6157] synthesizing module 'clock_divider' [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:488]
+INFO: [Synth 8-6155] done synthesizing module 'clock_divider' (1#1) [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:488]
+INFO: [Synth 8-6157] synthesizing module 'tx' [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:515]
+INFO: [Synth 8-6155] done synthesizing module 'tx' (2#1) [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:515]
+INFO: [Synth 8-6157] synthesizing module 'rx' [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:617]
+INFO: [Synth 8-6155] done synthesizing module 'rx' (3#1) [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:617]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg2_reg was removed.  [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:230]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg3_reg was removed.  [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:231]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg4_reg was removed.  [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:232]
+INFO: [Synth 8-6155] done synthesizing module 'board_to_board_tx_rx_v1_0_S00_AXI' (4#1) [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'board_to_board_tx_rx_v1_0' (5#1) [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ipshared/dc89/hdl/board_to_board_tx_rx_v1_0.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'vladimir_putin_board_to_board_tx_rx_0_1' (6#1) [c:/Users/Student/Desktop/russian_spies/russian_spies.srcs/sources_1/bd/vladimir_putin/ip/vladimir_putin_board_to_board_tx_rx_0_1/synth/vladimir_putin_board_to_board_tx_rx_0_1.v:57]
+WARNING: [Synth 8-3331] design board_to_board_tx_rx_v1_0_S00_AXI has unconnected port S_AXI_AWPROT[2]
+WARNING: [Synth 8-3331] design board_to_board_tx_rx_v1_0_S00_AXI has unconnected port S_AXI_AWPROT[1]
+WARNING: [Synth 8-3331] design board_to_board_tx_rx_v1_0_S00_AXI has unconnected port S_AXI_AWPROT[0]
+WARNING: [Synth 8-3331] design board_to_board_tx_rx_v1_0_S00_AXI has unconnected port S_AXI_ARPROT[2]
+WARNING: [Synth 8-3331] design board_to_board_tx_rx_v1_0_S00_AXI has unconnected port S_AXI_ARPROT[1]
+WARNING: [Synth 8-3331] design board_to_board_tx_rx_v1_0_S00_AXI has unconnected port S_AXI_ARPROT[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 526.441 ; gain = 154.867
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 526.441 ; gain = 154.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 526.441 ; gain = 154.867
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Constraints 18-5210] No constraint will be written out.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.087 . Memory (MB): peak = 844.277 ; gain = 2.492
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 844.277 ; gain = 472.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 844.277 ; gain = 472.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 844.277 ; gain = 472.703
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'tx'
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'rx'
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE3 |                       0000000001 |                             0000
+                 iSTATE2 |                       0000000010 |                             0001
+                 iSTATE1 |                       0000000100 |                             0010
+                  iSTATE |                       0000001000 |                             0011
+                 iSTATE0 |                       0000010000 |                             0100
+                 iSTATE8 |                       0000100000 |                             0101
+                 iSTATE6 |                       0001000000 |                             0110
+                 iSTATE5 |                       0010000000 |                             0111
+                 iSTATE7 |                       0100000000 |                             1000
+                 iSTATE4 |                       1000000000 |                             1001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE3 |                             0000 |                             0000
+                 iSTATE2 |                             0001 |                             0001
+                 iSTATE1 |                             0010 |                             0010
+                  iSTATE |                             0011 |                             0011
+                 iSTATE0 |                             0100 |                             0100
+                 iSTATE8 |                             0101 |                             0101
+                 iSTATE6 |                             0110 |                             0110
+                 iSTATE5 |                             0111 |                             0111
+                 iSTATE7 |                             1000 |                             1000
+                 iSTATE4 |                             1001 |                             1001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'rx'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 844.277 ; gain = 472.703
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 6     
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 5     
+	   8 Input     32 Bit        Muxes := 5     
+	  10 Input      8 Bit        Muxes := 2     
+	  10 Input      4 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 12    
+	  10 Input      1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module clock_divider 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module tx 
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	  10 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 4     
+	  10 Input      1 Bit        Muxes := 4     
+Module rx 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	  10 Input      8 Bit        Muxes := 2     
+	  10 Input      4 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 2     
+	  10 Input      1 Bit        Muxes := 3     
+Module board_to_board_tx_rx_v1_0_S00_AXI 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 6     
+	                5 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 5     
+	   8 Input     32 Bit        Muxes := 5     
+	   2 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3331] design vladimir_putin_board_to_board_tx_rx_0_1 has unconnected port s00_axi_awprot[2]
+WARNING: [Synth 8-3331] design vladimir_putin_board_to_board_tx_rx_0_1 has unconnected port s00_axi_awprot[1]
+WARNING: [Synth 8-3331] design vladimir_putin_board_to_board_tx_rx_0_1 has unconnected port s00_axi_awprot[0]
+WARNING: [Synth 8-3331] design vladimir_putin_board_to_board_tx_rx_0_1 has unconnected port s00_axi_arprot[2]
+WARNING: [Synth 8-3331] design vladimir_putin_board_to_board_tx_rx_0_1 has unconnected port s00_axi_arprot[1]
+WARNING: [Synth 8-3331] design vladimir_putin_board_to_board_tx_rx_0_1 has unconnected port s00_axi_arprot[0]
+INFO: [Synth 8-3886] merging instance 'inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_rresp_reg[0]' (FDRE) to 'inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_rresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_rresp_reg[1] )
+INFO: [Synth 8-3886] merging instance 'inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_bresp_reg[0]' (FDRE) to 'inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_bresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_bresp_reg[1] )
+INFO: [Synth 8-3332] Sequential element (inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_awaddr_reg[1]) is unused and will be removed from module vladimir_putin_board_to_board_tx_rx_0_1.
+INFO: [Synth 8-3332] Sequential element (inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_awaddr_reg[0]) is unused and will be removed from module vladimir_putin_board_to_board_tx_rx_0_1.
+INFO: [Synth 8-3332] Sequential element (inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_bresp_reg[1]) is unused and will be removed from module vladimir_putin_board_to_board_tx_rx_0_1.
+INFO: [Synth 8-3332] Sequential element (inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_araddr_reg[1]) is unused and will be removed from module vladimir_putin_board_to_board_tx_rx_0_1.
+INFO: [Synth 8-3332] Sequential element (inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_araddr_reg[0]) is unused and will be removed from module vladimir_putin_board_to_board_tx_rx_0_1.
+INFO: [Synth 8-3332] Sequential element (inst/board_to_board_tx_rx_v1_0_S00_AXI_inst/axi_rresp_reg[1]) is unused and will be removed from module vladimir_putin_board_to_board_tx_rx_0_1.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 844.277 ; gain = 472.703
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 844.277 ; gain = 472.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:23 . Memory (MB): peak = 844.281 ; gain = 472.707
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    12|
+|2     |LUT1   |     3|
+|3     |LUT2   |    38|
+|4     |LUT3   |    10|
+|5     |LUT4   |    15|
+|6     |LUT5   |    65|
+|7     |LUT6   |    49|
+|8     |MUXF7  |     8|
+|9     |FDCE   |    32|
+|10    |FDPE   |     2|
+|11    |FDRE   |   236|
+|12    |FDSE   |     1|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------------------------------------+----------------------------------+------+
+|      |Instance                                   |Module                            |Cells |
++------+-------------------------------------------+----------------------------------+------+
+|1     |top                                        |                                  |   471|
+|2     |  inst                                     |board_to_board_tx_rx_v1_0         |   471|
+|3     |    board_to_board_tx_rx_v1_0_S00_AXI_inst |board_to_board_tx_rx_v1_0_S00_AXI |   471|
+|4     |      baud_gen                             |clock_divider                     |    79|
+|5     |      uart_receiver                        |rx                                |    69|
+|6     |      uart_transmitter                     |tx                                |    34|
++------+-------------------------------------------+----------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 865.172 ; gain = 493.598
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:16 . Memory (MB): peak = 865.172 ; gain = 175.762
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 865.172 ; gain = 493.598
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 20 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+41 Infos, 16 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:26 . Memory (MB): peak = 867.023 ; gain = 506.953
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Student/Desktop/russian_spies/russian_spies.runs/vladimir_putin_board_to_board_tx_rx_0_1_synth_1/vladimir_putin_board_to_board_tx_rx_0_1.dcp' has been generated.
