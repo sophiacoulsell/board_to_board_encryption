@@ -11654,3 +11654,2859 @@ Writing a 1 to this bit position clears the receive FIFO
 
 !ENTRY com.xilinx.sdk.utils 0 0 2026-05-28 17:14:45.856
 !MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-5
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:20.018
+!MESSAGE XSCT Command: [disconnect tcfchan#2], Thread: Thread-138
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:20.082
+!MESSAGE XSCT command with result: [disconnect tcfchan#2], Result: [null, ]. Thread: Thread-138
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-05-29 12:36:21.041
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.051
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.096
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#3]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.109
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.142
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.155
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.171
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.176
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.203
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.211
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.242
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.251
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.291
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.299
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.302
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#3]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.311
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.322
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.332
+!MESSAGE XSCT Command: [version -server], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.342
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.351
+!MESSAGE XSCT Command: [version], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.356
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.364
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.379
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.381
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.409
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.417
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.431
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.436
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.461
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.469
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.481
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.489
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.511
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.516
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.531
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.537
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.561
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.568
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.591
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.599
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.602
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.615
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.622
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.631
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.665
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.673
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.721
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.741
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.776
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.781
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.851
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.942
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.982
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:21.989
+!MESSAGE XSCT Command: [con], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:22.001
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:42.216
+!MESSAGE XSCT Command: [disconnect tcfchan#3], Thread: Thread-175
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:42.229
+!MESSAGE XSCT command with result: [disconnect tcfchan#3], Result: [null, ]. Thread: Thread-175
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-05-29 12:36:43.210
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.218
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.231
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#4]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.241
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.256
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.265
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.276
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.286
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.311
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.316
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.353
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.361
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.397
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.402
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.415
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#4]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.422
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.436
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.441
+!MESSAGE XSCT Command: [version -server], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.454
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.461
+!MESSAGE XSCT Command: [version], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.471
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.478
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.491
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.499
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.522
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.529
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.541
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.551
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.571
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.582
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.591
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.601
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.621
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.631
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.646
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.656
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.676
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.682
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.707
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.716
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.724
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.733
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.742
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.756
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.791
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.796
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.841
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.851
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.896
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.902
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:43.981
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:44.069
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:44.104
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:44.116
+!MESSAGE XSCT Command: [con], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:36:44.131
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:46.092
+!MESSAGE XSCT Command: [disconnect tcfchan#4], Thread: Thread-244
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:46.102
+!MESSAGE XSCT command with result: [disconnect tcfchan#4], Result: [null, ]. Thread: Thread-244
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-05-29 12:51:47.090
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.103
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.116
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#5]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.129
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.141
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.154
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.165
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.170
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.191
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.201
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.230
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.237
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.282
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.290
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.300
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#5]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.308
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.320
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.329
+!MESSAGE XSCT Command: [version -server], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.336
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.342
+!MESSAGE XSCT Command: [version], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.354
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.362
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.376
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.381
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.404
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.410
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.427
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.435
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.456
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.461
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.476
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.482
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.509
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.516
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.530
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.537
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.560
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.569
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.590
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.596
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.607
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.610
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.624
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.630
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.662
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.670
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.710
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.721
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.757
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.762
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.829
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.890
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.921
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.930
+!MESSAGE XSCT Command: [con], Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:51:47.950
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-115
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:20.531
+!MESSAGE XSCT Command: [disconnect tcfchan#5], Thread: Thread-290
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:20.542
+!MESSAGE XSCT command with result: [disconnect tcfchan#5], Result: [null, ]. Thread: Thread-290
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-05-29 12:59:21.553
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.563
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.576
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#6]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.582
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.601
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.610
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.623
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.630
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.651
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.662
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.690
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.696
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.741
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.750
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.756
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#6]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.766
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.776
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.782
+!MESSAGE XSCT Command: [version -server], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.790
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.802
+!MESSAGE XSCT Command: [version], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.810
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.819
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.830
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.840
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.861
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.870
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.882
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.890
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.910
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.919
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.930
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.940
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.962
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.969
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.981
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:21.989
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.010
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.016
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.042
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.049
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.057
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.063
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.072
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.080
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.114
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.122
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.185
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.192
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.221
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.236
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.336
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.417
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.450
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.460
+!MESSAGE XSCT Command: [con], Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 12:59:22.482
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-128
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:10.205
+!MESSAGE XSCT Command: [disconnect tcfchan#6], Thread: Thread-327
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:10.216
+!MESSAGE XSCT command with result: [disconnect tcfchan#6], Result: [null, ]. Thread: Thread-327
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-05-29 13:01:11.223
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.230
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.241
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#7]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.250
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.269
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.277
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.290
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.297
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.320
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.326
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.356
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.362
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.411
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.422
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.430
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#7]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.440
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.451
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.460
+!MESSAGE XSCT Command: [version -server], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.468
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.470
+!MESSAGE XSCT Command: [version], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.483
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.490
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.502
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.509
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.530
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.536
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.549
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.556
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.576
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.582
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.596
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.602
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.622
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.630
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.642
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.649
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.670
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.676
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.700
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.703
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.717
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.722
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.730
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.740
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.770
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.780
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.821
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.832
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.876
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.881
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:11.964
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:12.036
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:12.070
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:12.080
+!MESSAGE XSCT Command: [con], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:01:12.092
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:18.162
+!MESSAGE XSCT Command: [disconnect tcfchan#7], Thread: Thread-468
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:18.218
+!MESSAGE XSCT command with result: [disconnect tcfchan#7], Result: [null, ]. Thread: Thread-468
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-05-29 13:48:19.181
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.189
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.210
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#8]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.221
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.243
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.252
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.265
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.270
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.290
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.302
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.336
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.341
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.384
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.393
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.401
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#8]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.410
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.422
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.429
+!MESSAGE XSCT Command: [version -server], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.448
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.456
+!MESSAGE XSCT Command: [version], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.462
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.470
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.484
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.490
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.510
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.520
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.529
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.538
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.561
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.570
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.582
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.590
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.610
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.618
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.629
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.638
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.658
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.669
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.689
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.698
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.702
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.716
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.721
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.729
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.769
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.778
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.818
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.828
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.858
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.868
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:19.942
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:20.028
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:20.061
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:20.069
+!MESSAGE XSCT Command: [con], Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-05-29 13:48:20.081
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-123
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:28.771
+!MESSAGE XSCT Command: [disconnect tcfchan#8], Thread: Thread-769
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:28.831
+!MESSAGE XSCT command with result: [disconnect tcfchan#8], Result: [null, ]. Thread: Thread-769
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-01 10:55:29.781
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.792
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.837
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#9]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.844
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.870
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.879
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.891
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.900
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.922
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.929
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.953
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.962
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:29.970
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is not configured]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.854
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.868
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#9]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.878
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.892
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.901
+!MESSAGE XSCT Command: [version -server], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.913
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.921
+!MESSAGE XSCT Command: [version], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.929
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.939
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.951
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.958
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.982
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:35.990
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.005
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.012
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.032
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.041
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.051
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.061
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.084
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.089
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.102
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.109
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.129
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.137
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.158
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.166
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.174
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.184
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.192
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:36.199
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:55:39.231
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [{Format=no targets found with "name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"". available targets:
+  1* xc7a35t, Time=1780336539228, Code=1}, ]. Thread: Worker-647
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-01 10:56:24.734
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.740
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.748
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#9]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.761
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.771
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.779
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.789
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.798
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.818
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.828
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.851
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.859
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.902
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.914
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.922
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#9]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.932
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.942
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.948
+!MESSAGE XSCT Command: [version -server], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.958
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.970
+!MESSAGE XSCT Command: [version], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.978
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.984
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:24.994
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.004
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.025
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.031
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.046
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.052
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.080
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.094
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.109
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.122
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.146
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.155
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.169
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.178
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.201
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.212
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.234
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.242
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.249
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.258
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.264
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.272
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.306
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.315
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.379
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.385
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.420
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.430
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.533
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.662
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.716
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.724
+!MESSAGE XSCT Command: [con], Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 10:56:25.738
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-656
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:09.370
+!MESSAGE XSCT Command: [disconnect tcfchan#9], Thread: Thread-963
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:09.387
+!MESSAGE XSCT command with result: [disconnect tcfchan#9], Result: [null, ]. Thread: Thread-963
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-01 11:12:10.403
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.418
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.440
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#10]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.449
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.465
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.474
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.483
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.493
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.513
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.524
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.549
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.560
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.597
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.605
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.615
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#10]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.622
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.637
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.644
+!MESSAGE XSCT Command: [version -server], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.656
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.662
+!MESSAGE XSCT Command: [version], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.673
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.681
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.691
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.701
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.722
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.730
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.742
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.749
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.769
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.779
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.789
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.797
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.819
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.827
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.839
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.846
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.867
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.874
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.896
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.904
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.911
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.920
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.928
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.937
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.969
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:10.977
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.043
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.051
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.087
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.098
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.227
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.313
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.349
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.358
+!MESSAGE XSCT Command: [con], Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:12:11.373
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-657
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:04.783
+!MESSAGE XSCT Command: [disconnect tcfchan#10], Thread: Thread-1030
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:04.790
+!MESSAGE XSCT command with result: [disconnect tcfchan#10], Result: [null, ]. Thread: Thread-1030
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-01 11:21:05.797
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.809
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.822
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#11]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.831
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.848
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.856
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.869
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.876
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.899
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.907
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.937
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.942
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.987
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:05.996
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.002
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#11]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.010
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.022
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.031
+!MESSAGE XSCT Command: [version -server], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.042
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.053
+!MESSAGE XSCT Command: [version], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.062
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.072
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.082
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.089
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.119
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.127
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.142
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.149
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.170
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.183
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.196
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.202
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.227
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.231
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.248
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.256
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.277
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.282
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.309
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.317
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.322
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.436
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.447
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.456
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.489
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.501
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.529
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.537
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.579
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.589
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.689
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.776
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.810
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.817
+!MESSAGE XSCT Command: [con], Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:21:06.837
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-654
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:32.307
+!MESSAGE XSCT Command: [disconnect tcfchan#11], Thread: Thread-1087
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:32.322
+!MESSAGE XSCT command with result: [disconnect tcfchan#11], Result: [null, ]. Thread: Thread-1087
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-01 11:26:33.342
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.351
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.367
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#12]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.369
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.389
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.397
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.409
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.417
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.449
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.457
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.503
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.509
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.546
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.550
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.562
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#12]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.572
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.581
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.589
+!MESSAGE XSCT Command: [version -server], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.603
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.609
+!MESSAGE XSCT Command: [version], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.619
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.626
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.642
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.650
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.676
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.682
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.696
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.702
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.721
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.729
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.746
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.749
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.770
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.782
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.796
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.802
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.824
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.830
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.849
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.861
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.869
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.877
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.888
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.896
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.929
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.937
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.981
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:33.989
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.027
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.031
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.146
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.230
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.269
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.278
+!MESSAGE XSCT Command: [con], Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:26:34.296
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-658
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:04.536
+!MESSAGE XSCT Command: [disconnect tcfchan#12], Thread: Thread-1131
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:04.549
+!MESSAGE XSCT command with result: [disconnect tcfchan#12], Result: [null, ]. Thread: Thread-1131
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-01 11:31:05.549
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.562
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.570
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.581
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.603
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.609
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.623
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.630
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.649
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.657
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.689
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==0} -index 0], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.697
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.741
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.750
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.762
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.769
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.782
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.789
+!MESSAGE XSCT Command: [version -server], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.798
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.805
+!MESSAGE XSCT Command: [version], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.814
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.821
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.841
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.852
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.870
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.882
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.896
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.902
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.926
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.930
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.949
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.957
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.976
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:05.986
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.000
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Basys3 210183B31C20A]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.006
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.030
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C20A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.036
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.062
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C20A" && level == 0}], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.070
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.076
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.087
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.102
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.109
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.144
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.149
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.202
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.210
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.276
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.286
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.381
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.456
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.496
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C20A"} -index 0], Result: [null, ]. Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.502
+!MESSAGE XSCT Command: [con], Thread: Worker-655
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-01 11:31:06.517
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-655
+
+!ENTRY org.eclipse.tcf 4 0 2026-06-01 11:43:14.488
+!MESSAGE TCF channel terminated
+!STACK 0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:209)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:345)
+	at java.io.FilterInputStream.read(FilterInputStream.java:107)
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:185)
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:84)
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:327)
+!SESSION 2026-06-03 10:09:35.973 -----------------------------------------------
+eclipse.buildId=2018.2
+java.version=1.8.0_112
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:/Users/Student/Desktop/russian_spies/russian_spies.sdk
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-06-03 10:09:47.794
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.ui 2 0 2026-06-03 10:09:48.466
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-03 10:09:48.466
+!MESSAGE Commands should really have a category: plug-in='com.xilinx.sdk.appwiz', id='com.xilinx.sdk.app.commands.ChangeAtfBuiltReferences', categoryId='com.xilinx.sdk.app.commands.category'
+
+!ENTRY org.eclipse.ui 2 0 2026-06-03 10:09:49.217
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-03 10:09:49.217
+!MESSAGE Commands should really have a category: plug-in='com.xilinx.sdk.appwiz', id='com.xilinx.sdk.app.commands.ChangeAtfBuiltReferences', categoryId='com.xilinx.sdk.app.commands.category'
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:00.029
+!MESSAGE XSCT Command: [::hsi::utils::init_repo], Thread: Worker-2
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:00.042
+!MESSAGE XSCT Command: [set sdk::sdk_chan tcfchan#0], Thread: Thread-18
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:03.085
+!MESSAGE XSCT command with result: [::hsi::utils::init_repo], Result: [null, ]. Thread: Worker-2
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:03.097
+!MESSAGE XSCT command with result: [set sdk::sdk_chan tcfchan#0], Result: [null, tcfchan#0]. Thread: Thread-18
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:03.107
+!MESSAGE XSCT Command: [setws C:/Users/Student/Desktop/russian_spies/russian_spies.sdk], Thread: Thread-18
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:03.117
+!MESSAGE XSCT Command: [::hsi::utils::openhw C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Thread: Worker-6
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:03.127
+!MESSAGE XSCT command with result: [setws C:/Users/Student/Desktop/russian_spies/russian_spies.sdk], Result: [null, ]. Thread: Thread-18
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:05.571
+!MESSAGE XSCT command with result: [::hsi::utils::openhw C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Result: [null, ]. Thread: Worker-6
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:38.861
+!MESSAGE XSCT Command: [::hsi::utils::get_design_properties -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:38.876
+!MESSAGE XSCT command with result: [::hsi::utils::get_design_properties -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Result: [null, {"device": "7a35t",
+"family": "artix7",
+"timestamp": "Wed May 27 11:44:03 2026",
+"vivado_version": "2018.2",
+"part": "xc7a35tcpg236-1",
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:38.884
+!MESSAGE XSCT Command: [::hsi::utils::get_all_periphs -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:38.901
+!MESSAGE XSCT command with result: [::hsi::utils::get_all_periphs -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Result: [null, {"axi_gpio_0": {"hier_name": "axi_gpio_0",
+"type": "axi_gpio",
+"version": "2.0",
+"ip_type": "PERIPHERAL",
+},
+"axi_uartlite_0": {"hier_name": "axi_uartlite_0",
+"type": "axi_uartlite",
+"version": "2.0",
+"ip_type": "PERIPHERAL",
+},
+"board_to_board_tx_rx_0": {"hier_name": "board_to_board_tx_rx_0",
+"type": "board_to_board_tx_rx",
+"version": "1.0",
+"ip_type": "PERIPHERAL",
+},
+"clk_wiz_1": {"hier_name": "clk_wiz_1",
+"type": "clk_wiz",
+"version": "6.0",
+"ip_type": "PERIPHERAL",
+},
+"custom_axi_ip_0": {"hier_name": "custom_axi_ip_0",
+"type": "custom_axi_ip",
+"version": "1.0",
+"ip_type": "PERIPHERAL",
+},
+"mdm_1": {"hier_name": "mdm_1",
+"type": "mdm",
+"version": "3.2",
+"ip_type": "DEBUG",
+},
+"microblaze_0": {"hier_name": "microblaze_0",
+"type": "microblaze",
+"version": "10.0",
+"ip_type": "PROCESSOR",
+},
+"microblaze_0_axi_periph": {"hier_name": "microblaze_0_axi_periph",
+"type": "axi_interconnect",
+"version": "2.1",
+"ip_type": "BUS",
+},
+"microblaze_0_local_memory_dlmb_bram_if_cntlr": {"hier_name": "microblaze_0_local_memory_dlmb_bram_if_cntlr",
+"type": "lmb_bram_if_cntlr",
+"version": "4.0",
+"ip_type": "MEMORY_CNTLR",
+},
+"microblaze_0_local_memory_dlmb_v10": {"hier_name": "microblaze_0_local_memory_dlmb_v10",
+"type": "lmb_v10",
+"version": "3.0",
+"ip_type": "BUS",
+},
+"microblaze_0_local_memory_ilmb_bram_if_cntlr": {"hier_name": "microblaze_0_local_memory_ilmb_bram_if_cntlr",
+"type": "lmb_bram_if_cntlr",
+"version": "4.0",
+"ip_type": "MEMORY_CNTLR",
+},
+"microblaze_0_local_memory_ilmb_v10": {"hier_name": "microblaze_0_local_memory_ilmb_v10",
+"type": "lmb_v10",
+"version": "3.0",
+"ip_type": "BUS",
+},
+"microblaze_0_local_memory_lmb_bram": {"hier_name": "microblaze_0_local_memory_lmb_bram",
+"type": "blk_mem_gen",
+"version": "8.4",
+"ip_type": "MEMORY",
+},
+"rst_clk_wiz_1_100M": {"hier_name": "rst_clk_wiz_1_100M",
+"type": "proc_sys_reset",
+"version": "5.0",
+"ip_type": "PERIPHERAL",
+},
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 1 0 2026-06-03 10:10:40.742
+!MESSAGE Updating toolusage
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.774
+!MESSAGE XSCT Command: [::hsi::utils::get_ps_config_params -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.790
+!MESSAGE XSCT command with result: [::hsi::utils::get_ps_config_params -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Result: [null, {}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.797
+!MESSAGE XSCT Command: [::hsi::utils::get_all_register_data -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.820
+!MESSAGE XSCT command with result: [::hsi::utils::get_all_register_data -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0], Result: [null, {"axi_gpio_0": {"GPIO_DATA": {"description": "Channel-1 AXI GPIO Data register",
+"address_offset": "0x0",
+"access": "read-write",
+"size": "16",
+"fields": {"Channel-1 GPIO DATA": {"access": "read-write",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "16",
+"desc": "AXI GPIO Data Register.
+For each I/O bit programmed as input
+  R - Reads value on the input pin.
+  W - No effect.
+For each I/O bit programmed as output
+  R - Reads value on GPIO_O pins
+  W - Writes value to the corresponding AXI GPIO 
+      data register bit and output pin
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"GPIO_TRI": {"description": "Channel-1 AXI GPIO 3-State Control register",
+"address_offset": "0x4",
+"access": "read-write",
+"size": "16",
+"fields": {"Channel-1 GPIO TRI": {"access": "read-write",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "16",
+"desc": "AXI GPIO 3-State Control Register
+Each I/O pin of the AXI GPIO is individually programmable as an input or output   For each of the bits     0 - I/O pin configured as output     1 - I/O pin configured as input
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"GPIO2_DATA": {"description": "Channel-2 AXI GPIO Data register",
+"address_offset": "0x8",
+"access": "read-write",
+"size": "32",
+"fields": {"Channel-2 GPIO DATA": {"access": "read-write",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "32",
+"desc": "AXI GPIO Data Register.
+For each I/O bit programmed as input
+  R - Reads value on the input pin.
+  W - No effect.
+For each I/O bit programmed as output
+  R - Reads value on GPIO_O pins
+  W - Writes value to the corresponding AXI GPIO 
+      data register bit and output pin
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"GPIO2_TRI": {"description": "Channel-2 AXI GPIO 3-State Control register",
+"address_offset": "0xC",
+"access": "read-write",
+"size": "32",
+"fields": {"Channel-2 GPIO TRI": {"access": "read-write",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "32",
+"desc": "AXI GPIO 3-State Control Register
+Each I/O pin of the AXI GPIO is individually programmable as an input or output   For each of the bits     0 - I/O pin configured as output     1 - I/O pin configured as input
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"GIER": {"description": "Global Interrupt Enable register",
+"address_offset": "0x11C",
+"access": "read-write",
+"size": "32",
+"fields": {"Global Interrupt Enable": {"access": "read-write",
+"bit_offset": "31",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Master enable for the device interrupt output
+  0 - Disabled
+  1 - Enabled
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"IP_IER": {"description": "IP Interrupt Enable register",
+"address_offset": "0x128",
+"access": "read-write",
+"size": "32",
+"fields": {"Channel-1 Interrupt Enable": {"access": "read-write",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Enable Channel 1 Interrupt
+  0 - Disabled (masked)
+  1 - Enabled
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Channel-2 Interrupt Enable": {"access": "read-write",
+"bit_offset": "1",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Enable Channel 2 Interrupt
+  0 - Disabled (masked)
+  1 - Enabled
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"IP_ISR": {"description": "IP Interrupt Status register",
+"address_offset": "0x120",
+"access": "read-write",
+"size": "32",
+"fields": {"Channel-1 Interrupt Status": {"access": "read-write",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Channel 1 Interrupt Status
+  0 - No Channel 1 input interrupt
+  1 - Channel 1 input interrupt
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Channel-2 Interrupt Status": {"access": "read-write",
+"bit_offset": "1",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Channel 2 Interrupt Status
+  0 - No Channel 2 input interrupt
+  1 - Channel 2 input interrupt
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+},
+"axi_uartlite_0": {"RX_FIFO": {"description": "Receive data FIFO",
+"address_offset": "0x0",
+"access": "read-only",
+"size": "32",
+"fields": {"RX_DATA": {"access": "read-only",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "8",
+"desc": "UART Receive Data
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"TX_FIFO": {"description": "Transmit data FIFO",
+"address_offset": "0x4",
+"access": "write-only",
+"size": "32",
+"fields": {"TX_DATA": {"access": "write-only",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "8",
+"desc": "UART Transmit Data
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"CTRL_REG": {"description": "UART Lite control register",
+"address_offset": "0xC",
+"access": "write-only",
+"size": "32",
+"fields": {"RST_TXFIFO": {"access": "write-only",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Reset/clear the transmit FIFO
+Writing a 1 to this bit position clears the transmit FIFO
+  0 - Do nothing
+  1 - Clear the transmit FIFO
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"RST_RXFIFO": {"access": "write-only",
+"bit_offset": "1",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Reset/clear the receive FIFO
+Writing a 1 to this bit position clears the receive FIFO
+  0 - Do nothing
+  1 - Clear the receive FIFO
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Enable_Intr": {"access": "write-only",
+"bit_offset": "4",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Enable interrupt for the AXI UART Lite
+  0 - Disable interrupt signal
+  1 - Enable interrupt signal
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+"STAT_REG": {"description": "UART Lite status register",
+"address_offset": "0x8",
+"access": "read-only",
+"size": "32",
+"fields": {"RX_FIFO_Valid_Data": {"access": "read-only",
+"bit_offset": "0",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates if the receive FIFO has data.
+  0 - Receive FIFO is empty
+  1 - Receive FIFO has data
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"RX_FIFO_Full": {"access": "read-only",
+"bit_offset": "1",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates if the receive FIFO is full.
+  0 - Receive FIFO is not full
+  1 - Receive FIFO is full
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"TX_FIFO_Empty": {"access": "read-only",
+"bit_offset": "2",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates if the transmit FIFO is empty.
+  0 - Transmit FIFO is not empty
+  1 - Transmit FIFO is empty
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"TX_FIFO_Full": {"access": "read-only",
+"bit_offset": "3",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates if the transmit FIFO is full.
+  0 - Transmit FIFO is not full
+  1 - Transmit FIFO is full
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Intr_Enabled": {"access": "read-only",
+"bit_offset": "4",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates that interrupts is enabled.
+  0 - Interrupt is disabled
+  1 - Interrupt is enabled
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Overrun_Error": {"access": "read-only",
+"bit_offset": "5",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates that a overrun error has occurred after the last time the status register was read. Overrun is when a new character has been received but the receive FIFO is full. The received character is ignored and not written into the receive FIFO. This bit is cleared when the status register is read.      0 - No overrun error has occurred      1 - Overrun error has occurred
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Frame_Error": {"access": "read-only",
+"bit_offset": "6",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates that a frame error has occurred after the last time the status register was read. Frame error is defined as detection of a stop bit with the value 0. The receive character is ignored and not written to the receive FIFO. This bit is cleared when the status register is read.      0 - No frame error has occurred   1 - Frame error has occurred
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+"Parity_Error": {"access": "read-only",
+"bit_offset": "7",
+"bit_range": "",
+"bit_width": "1",
+"desc": "Indicates that a parity error has occurred after the last time the status register was read. If the UART is configured without any parity handling, this bit is always 0. The received character is written into the receive FIFO. This bit is cleared when the status register is read.      0 - No parity error has occurred      1 - Parity error has occurred
+",
+"enum_values": "",
+"lsb": "",
+"mod_write_val": "",
+"msb": "",
+"read_action": "",
+},
+},
+},
+},
+"board_to_board_tx_rx_0": {},
+"custom_axi_ip_0": {},
+"microblaze_0_local_memory_dlmb_bram_if_cntlr": {},
+"microblaze_0_local_memory_ilmb_bram_if_cntlr": {},
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.829
+!MESSAGE XSCT Command: [::hsi::utils::get_addr_ranges -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.861
+!MESSAGE XSCT command with result: [::hsi::utils::get_addr_ranges -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0], Result: [null, {"axi_gpio_0_S_AXI": {"name": "axi_gpio_0",
+"base": "0x40000000",
+"high": "0x4000FFFF",
+"size": "65536",
+"slaveintf": "S_AXI",
+"type": "REGISTER",
+"flags": "3",
+"segment": "",
+"acctype": "",
+"tz": "",
+},
+"axi_uartlite_0_S_AXI": {"name": "axi_uartlite_0",
+"base": "0x40600000",
+"high": "0x4060FFFF",
+"size": "65536",
+"slaveintf": "S_AXI",
+"type": "REGISTER",
+"flags": "3",
+"segment": "",
+"acctype": "",
+"tz": "",
+},
+"custom_axi_ip_0_S00_AXI": {"name": "custom_axi_ip_0",
+"base": "0x44A00000",
+"high": "0x44A0FFFF",
+"size": "65536",
+"slaveintf": "S00_AXI",
+"type": "REGISTER",
+"flags": "3",
+"segment": "",
+"acctype": "",
+"tz": "",
+},
+"board_to_board_tx_rx_0_S00_AXI": {"name": "board_to_board_tx_rx_0",
+"base": "0x44A10000",
+"high": "0x44A1FFFF",
+"size": "65536",
+"slaveintf": "S00_AXI",
+"type": "REGISTER",
+"flags": "3",
+"segment": "",
+"acctype": "",
+"tz": "",
+},
+"microblaze_0_local_memory_dlmb_bram_if_cntlr_SLMB_Mem": {"name": "microblaze_0_local_memory_dlmb_bram_if_cntlr",
+"base": "0x00000000",
+"high": "0x0001FFFF",
+"size": "131072",
+"slaveintf": "SLMB",
+"type": "MEMORY",
+"flags": "7",
+"segment": "Mem",
+"acctype": "",
+"tz": "",
+},
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.869
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_ENABLED], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.889
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_ENABLED], Result: [null, 1]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.902
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_EVENT_COUNTERS], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.909
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_EVENT_COUNTERS], Result: [null, 5]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.920
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_LATENCY_COUNTERS], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.929
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_LATENCY_COUNTERS], Result: [null, 1]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.939
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_COUNTER_WIDTH], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.949
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_DEBUG_COUNTER_WIDTH], Result: [null, 32]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.956
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_FREQ], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.962
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_FREQ], Result: [null, 100000000]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.969
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_CPU_CLK_FREQ_HZ], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.984
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_param_value C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0 C_CPU_CLK_FREQ_HZ], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:40.990
+!MESSAGE XSCT Command: [::hsi::utils::get_cpu_nr -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.002
+!MESSAGE XSCT command with result: [::hsi::utils::get_cpu_nr -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf], Result: [null, {"microblaze_0": {"bscan": "2",
+"index": "0",
+},
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.015
+!MESSAGE XSCT Command: [::hsi::utils::get_addr_ranges -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf mdm_1], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.022
+!MESSAGE XSCT command with result: [::hsi::utils::get_addr_ranges -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf mdm_1], Result: [null, {}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.030
+!MESSAGE XSCT Command: [::hsi::utils::get_all_register_data -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf mdm_1], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.042
+!MESSAGE XSCT command with result: [::hsi::utils::get_all_register_data -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf mdm_1], Result: [null, {"microblaze_0": {},
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.050
+!MESSAGE XSCT Command: [::hsi::utils::get_connected_periphs C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf mdm_1], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.056
+!MESSAGE XSCT command with result: [::hsi::utils::get_connected_periphs C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf mdm_1], Result: [null, microblaze_0]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.069
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.082
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.090
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.209
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.222
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.229
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.241
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.262
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.269
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==0} -index 0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.296
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==0} -index 0], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.302
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.349
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.362
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.369
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.381
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.390
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.401
+!MESSAGE XSCT Command: [version -server], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.410
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.2]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.417
+!MESSAGE XSCT Command: [version], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.427
+!MESSAGE XSCT command with result: [version], Result: [null, 2018.2]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.436
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.449
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.458
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.482
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.489
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.501
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.505
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.529
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.537
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.549
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.556
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.579
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.587
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.601
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Digilent Basys3 210183B31C14A]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.610
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.632
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Basys3 210183B31C14A" && level==1}], Result: [null,      2  xc7a35t (idcode 0362d093 irlen 6 fpga)]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.641
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C14A" && level == 0}], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.661
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Basys3 210183B31C14A" && level == 0}], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.669
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.682
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.689
+!MESSAGE XSCT Command: [::hsi::utils::get_clock_info -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.702
+!MESSAGE XSCT command with result: [::hsi::utils::get_clock_info -json C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/vladimir_putin_wrapper_hw_platform_0/system.hdf microblaze_0], Result: [null, {"Clk": "100000000",
+"Dbg_Clk": "",
+}]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.712
+!MESSAGE XSCT Command: [configparams mdm-detect-bscan-mask 2], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.717
+!MESSAGE XSCT command with result: [configparams mdm-detect-bscan-mask 2], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.729
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C14A"} -index 0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.763
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C14A"} -index 0], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.770
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.832
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.848
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C14A"} -index 0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.882
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C14A"} -index 0], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:41.889
+!MESSAGE XSCT Command: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:42.050
+!MESSAGE XSCT command with result: [dow C:/Users/Student/Desktop/russian_spies/russian_spies.sdk/secwet_agents/Debug/secwet_agents.elf], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:42.172
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C14A"} -index 0], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:42.209
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Basys3 210183B31C14A"} -index 0], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:42.221
+!MESSAGE XSCT Command: [con], Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 10:10:42.232
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-0
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 11:39:04.938
+!MESSAGE XSCT Command: [disconnect tcfchan#1], Thread: Thread-75
+
+!ENTRY com.xilinx.sdk.utils 0 0 2026-06-03 11:39:05.044
+!MESSAGE XSCT command with result: [disconnect tcfchan#1], Result: [null, ]. Thread: Thread-75

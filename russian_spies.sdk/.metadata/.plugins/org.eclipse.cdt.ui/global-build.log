@@ -615,3 +615,517 @@ mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
    8340	    292	   3120	  11752	   2de8	secwet_agents.elf
 'Finished building: secwet_agents.elf.size'
 ' '
+12:36:16 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+12:36:40 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+12:50:12 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:160:40: error: 'key' undeclared (first use in this function)
+                 send_encrypted_message(key);
+                                        ^~~
+../src/main.c:160:40: note: each undeclared identifier is reported only once for each function it appears in
+../src/main.c:180:13: error: redefinition of 'switches'
+         u32 switches = XGpio_DiscreteRead(&gpio, 1);
+             ^~~~~~~~
+../src/main.c:172:13: note: previous definition of 'switches' was here
+         u32 switches = XGpio_DiscreteRead(&gpio, 1);
+             ^~~~~~~~
+../src/main.c:183:13: error: conflicting types for 'key'
+         u32 key = switches & 0xFF;
+             ^~~
+../src/main.c:173:12: note: previous definition of 'key' was here
+         u8 key = switches & 0xFF;
+            ^~~
+../src/main.c:133:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+make: *** [src/main.o] Error 1
+12:50:55 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:133:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   8340	    292	   3120	  11752	   2de8	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+12:51:44 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+12:54:29 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:133:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   8292	    292	   3120	  11704	   2db8	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+12:58:03 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:146:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   8380	    292	   3120	  11792	   2e10	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+12:59:18 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+13:01:08 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+13:44:53 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'send_encrypted_message':
+../src/main.c:100:9: warning: unused variable 'xored' [-Wunused-variable]
+      u8 xored = c ^ last_ciphertext;
+         ^~~~~
+../src/main.c: In function 'receive_encrypted_message':
+../src/main.c:131:27: error: 'receieved_encrypted' undeclared (first use in this function); did you mean 'received_encrypted'?
+         prev_ciphertext = receieved_encrypted;
+                           ^~~~~~~~~~~~~~~~~~~
+                           received_encrypted
+../src/main.c:131:27: note: each undeclared identifier is reported only once for each function it appears in
+../src/main.c: In function 'main':
+../src/main.c:154:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+make: *** [src/main.o] Error 1
+13:45:16 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'send_encrypted_message':
+../src/main.c:100:9: warning: unused variable 'xored' [-Wunused-variable]
+      u8 xored = c ^ last_ciphertext;
+         ^~~~~
+../src/main.c: In function 'main':
+../src/main.c:154:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   8456	    292	   3116	  11864	   2e58	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+13:48:16 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+10:38:36 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:184:10: warning: implicit declaration of function 'xil_print'; did you mean 'xil_printf'? [-Wimplicit-function-declaration]
+          xil_print("Set your private key via the first 8 switches on your FPGA. Hit enter when ready.");
+          ^~~~~~~~~
+          xil_printf
+../src/main.c:188:23: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                       ^~
+../src/main.c:188:23: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:188:40: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                                        ^~
+../src/main.c:188:40: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:208:39: warning: implicit declaration of function 'power_mod'; did you mean 'power_modulo'? [-Wimplicit-function-declaration]
+    unsigned long long shared_secret = power_mod(their_public_key, my_private_key, p);
+                                       ^~~~~~~~~
+                                       power_modulo
+../src/main.c:217:28: error: 'shared_key' undeclared (first use in this function); did you mean 'shared_secret'?
+     send_encrypted_message(shared_key);
+                            ^~~~~~~~~~
+                            shared_secret
+../src/main.c:217:28: note: each undeclared identifier is reported only once for each function it appears in
+../src/main.c:208:23: warning: unused variable 'shared_secret' [-Wunused-variable]
+    unsigned long long shared_secret = power_mod(their_public_key, my_private_key, p);
+                       ^~~~~~~~~~~~~
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+make: *** [src/main.o] Error 1
+10:38:56 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:184:10: warning: implicit declaration of function 'xil_print'; did you mean 'xil_printf'? [-Wimplicit-function-declaration]
+          xil_print("Set your private key via the first 8 switches on your FPGA. Hit enter when ready.");
+          ^~~~~~~~~
+          xil_printf
+../src/main.c:188:23: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                       ^~
+../src/main.c:188:23: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:188:40: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                                        ^~
+../src/main.c:188:40: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:208:36: warning: implicit declaration of function 'power_mod'; did you mean 'power_modulo'? [-Wimplicit-function-declaration]
+    unsigned long long shared_key = power_mod(their_public_key, my_private_key, p);
+                                    ^~~~~~~~~
+                                    power_modulo
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+./src/main.o: In function `main':
+C:\Users\Student\Desktop\russian_spies\russian_spies.sdk\secwet_agents\Debug/../src/main.c:184: undefined reference to `xil_print'
+C:\Users\Student\Desktop\russian_spies\russian_spies.sdk\secwet_agents\Debug/../src/main.c:208: undefined reference to `power_mod'
+collect2.exe: error: ld returned 1 exit status
+make: *** [secwet_agents.elf] Error 1
+10:39:31 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:188:23: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                       ^~
+../src/main.c:188:23: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:188:40: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                                        ^~
+../src/main.c:188:40: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:201:23: warning: implicit declaration of function 'power_modulo'; did you mean 'power_mod'? [-Wimplicit-function-declaration]
+    u8 my_public_key = power_modulo(g, my_private_key, p);
+                       ^~~~~~~~~~~~
+                       power_mod
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+./src/main.o: In function `main':
+C:\Users\Student\Desktop\russian_spies\russian_spies.sdk\secwet_agents\Debug/../src/main.c:201: undefined reference to `power_modulo'
+collect2.exe: error: ld returned 1 exit status
+make: *** [secwet_agents.elf] Error 1
+10:39:42 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:188:23: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                       ^~
+../src/main.c:188:23: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:188:40: warning: comparison between pointer and integer
+          while (ready != "\r" || ready != "\n") {
+                                        ^~
+../src/main.c:188:40: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  14644	    292	   3120	  18056	   4688	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+10:42:11 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:232:1: error: expected declaration or statement at end of input
+ }
+ ^
+../src/main.c:166:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:165:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:164:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+make: *** [src/main.o] Error 1
+10:42:23 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:166:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:165:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:164:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  14672	    292	   3116	  18080	   46a0	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+10:55:26 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+10:56:24 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+11:10:53 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:166:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:165:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:164:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:162:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  15128	    292	   3116	  18536	   4868	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+11:12:08 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+11:20:59 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:170:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:169:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:168:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:166:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  15420	    292	   3120	  18832	   4990	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+11:21:02 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+11:25:11 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'choose_mode':
+../src/main.c:202:13: warning: implicit declaration of function 'XUartLite_IsReceiveEmpty' [-Wimplicit-function-declaration]
+         if (XUartLite_IsReceiveEmpty(STDIN_BASEADDRESS) == 0)
+             ^~~~~~~~~~~~~~~~~~~~~~~~
+../src/main.c: In function 'main':
+../src/main.c:231:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:230:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:229:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:227:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+./src/main.o: In function `choose_mode':
+C:\Users\Student\Desktop\russian_spies\russian_spies.sdk\secwet_agents\Debug/../src/main.c:202: undefined reference to `XUartLite_IsReceiveEmpty'
+collect2.exe: error: ld returned 1 exit status
+make: *** [secwet_agents.elf] Error 1
+11:25:44 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:232:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:231:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:230:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:228:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  15436	    292	   3120	  18848	   49a0	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+11:26:31 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+11:30:55 **** Auto Build of configuration Debug for project secwet_agents ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../secwet_agents_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:231:9: warning: variable 'buffer_index' set but not used [-Wunused-but-set-variable]
+     int buffer_index = 0;
+         ^~~~~~~~~~~~
+../src/main.c:230:10: warning: unused variable 'encoded' [-Wunused-variable]
+     char encoded[100];
+          ^~~~~~~
+../src/main.c:229:10: warning: unused variable 'buffer' [-Wunused-variable]
+     char buffer[100];
+          ^~~~~~
+../src/main.c:227:10: warning: unused variable 'c' [-Wunused-variable]
+     char c;
+          ^
+'Finished building: ../src/main.c'
+' '
+'Building target: secwet_agents.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../secwet_agents_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "secwet_agents.elf"  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: secwet_agents.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size secwet_agents.elf  |tee "secwet_agents.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  15408	    292	   3116	  18816	   4980	secwet_agents.elf
+'Finished building: secwet_agents.elf.size'
+' '
+11:31:02 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.
+10:10:39 **** Incremental Build of configuration Debug for project secwet_agents ****
+make all 
+make: Nothing to be done for `all'.

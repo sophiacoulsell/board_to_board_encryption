@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1780010755">
   <File Type="PA-TCL" Name="vladimir_putin_wrapper.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="vladimir_putin_wrapper_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="vladimir_putin_wrapper_reports.tcl"/>
   <File Type="RDS-RDS" Name="vladimir_putin_wrapper.vds"/>
   <File Type="RDS-UTIL" Name="vladimir_putin_wrapper_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="vladimir_putin_wrapper_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="vladimir_putin_wrapper.dcp"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="vladimir_putin_wrapper_timing_summary_synth.rpt"/>
-  <File Type="VDS-TIMING-PB" Name="vladimir_putin_wrapper_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/bd/vladimir_putin/vladimir_putin.bd">
@@ -51,13 +48,13 @@
   </Strategy>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_mdm_1_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_microblaze_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_axi_gpio_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_clk_wiz_1_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_axi_uartlite_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_axi_gpio_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_rst_clk_wiz_1_100M_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_axi_uartlite_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_xbar_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_dlmb_bram_if_cntlr_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_ilmb_v10_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_dlmb_bram_if_cntlr_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_ilmb_bram_if_cntlr_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_dlmb_v10_0"/>
   <BlockFileSet Type="BlockSrcs" Name="vladimir_putin_lmb_bram_0"/>

@@ -2,6 +2,7 @@
 #include "xil_printf.h"
 #include "xparameters.h"
 #include "xil_io.h"
+#include "xuartlite_l.h"
 
 #define CUSTOM_IP_BASE XPAR_CUSTOM_AXI_IP_0_S00_AXI_BASEADDR
 
@@ -52,6 +53,11 @@ u8 uart_receive_byte()
     return data;
 }
 
+int uart_has_byte()
+{
+    return (Xil_In32(B2B_UART_BASE + RX_STATUS_REG) & 0x1);
+}
+
 
 void send_encrypted_message(u8 key)
 {
@@ -67,6 +73,19 @@ void send_encrypted_message(u8 key)
 
         if (c == '\r' || c == '\n')
             break;
+
+        if (c == '\b' || c == 0x7F)
+           {
+               if (buffer_index > 0)
+               {
+                   buffer_index--;
+
+                   // Visually erase the character in PuTTY
+                   xil_printf("\b \b");
+               }
+
+               continue;
+           }
 
         if (buffer_index < 99)
         {
@@ -127,6 +146,81 @@ void receive_encrypted_message(u8 key)
     xil_printf("Received decrypted message: %s\r\n\r\n", received_msg);
 }
 
+unsigned long long power_mod(unsigned long long base, unsigned long long exp, unsigned long long mod) {
+    unsigned long long result = 1;
+    base = base % mod; // Update base if it is greater than or equal to mod
+
+    while (exp > 0) {
+        // If exp is odd, multiply base with the result
+        if (exp % 2 == 1) {
+            result = (result * base) % mod;
+        }
+        // exp must be even now, shift or divide by 2
+        exp = exp >> 1;
+        base = (base * base) % mod;
+    }
+    return result;
+}
+
+char choose_mode()
+{
+    char my_mode;
+    u8 their_mode;
+
+    xil_printf("Choose your mode: s = send, r = receive. Waiting for either your input or the other board's mode: ");
+
+    while (1)
+    {
+        if (uart_has_byte())
+        {
+            their_mode = uart_receive_byte();
+
+            if (their_mode == 'S' || their_mode == 's')
+            {
+                my_mode = 'r';
+
+                xil_printf("\r\nOther board chose SEND.\r\n");
+                xil_printf("You are now RECEIVE.\r\n");
+
+                return my_mode;
+            }
+            else if (their_mode == 'R' || their_mode == 'r')
+            {
+                my_mode = 's';
+
+                xil_printf("\r\nOther board chose RECEIVE.\r\n");
+                xil_printf("You are now SEND.\r\n");
+
+                return my_mode;
+            }
+            else
+            {
+                xil_printf("\r\nReceived invalid mode from other board: %c\r\n", their_mode);
+            }
+        }
+
+        if (XUartLite_IsReceiveEmpty(STDIN_BASEADDRESS) == 0)
+        {
+            my_mode = inbyte();
+            xil_printf("%c\r\n", my_mode);
+
+            if (my_mode == 'S' || my_mode == 's' ||
+                my_mode == 'R' || my_mode == 'r')
+            {
+                uart_send_byte(my_mode);
+
+                xil_printf("You chose: %c\r\n", my_mode);
+
+                return my_mode;
+            }
+            else
+            {
+                xil_printf("Invalid mode. Type s or r.\r\n");
+            }
+        }
+    }
+}
+
 int main()
 {
     XGpio gpio;
@@ -141,82 +235,59 @@ int main()
     // Channel 1 is input for switches
     XGpio_SetDataDirection(&gpio, 1, 0xFFFFFFFF);
 
+    unsigned long long p = 29;
+    unsigned long long g = 3;
+
     while (1)
     {
-        xil_printf("Enter message to encrypt: ");
+
 
         buffer_index = 0;
 
         while (1)
         {
-            u32 switches = XGpio_DiscreteRead(&gpio, 1);
-            u8 key = switches & 0xFF;
+        	xil_printf("Set your private key via the first 8 switches on your FPGA. Hit enter when ready.\r\n");
 
-            xil_printf("Key used: %d\r\n", key);
-            xil_printf("Choose mode: s = send, r = receive: ");
+        	char ready;
+			while (1)
+			{
+				ready = inbyte();
+				if (ready == '\r' || ready == '\n')
+					break;
+			}
 
-            char mode = inbyte();
-            xil_printf("%c\r\n", mode);
+			// read personal private key from switches
+			u32 switches = XGpio_DiscreteRead(&gpio, 1);
+			u8 my_private_key = switches & 0xFF;
 
-            if (mode == 's' || mode == 'S')
-            {
-                send_encrypted_message(key);
-            }
-            else if (mode == 'r' || mode == 'R')
-            {
-                receive_encrypted_message(key);
-            }
-            else
-            {
-                xil_printf("Invalid mode. Type s or r.\r\n\r\n");
-            }
-        }
+			if (my_private_key == 0)
+			{
+				my_private_key = 1;
+				xil_printf("Private key was 0, using 1 instead.\r\n");
+			}
 
-        buffer[buffer_index] = '\0';
+			xil_printf("Private key used: %d\r\n", my_private_key);
 
-        // Read switches
-        u32 switches = XGpio_DiscreteRead(&gpio, 1);
+			xil_printf("Performing secure Diffie Hellman key exchange...\r\n");
 
-        // Use lower 8 bits as key
-        u32 key = switches & 0xFF;
+			// derive personal public key from personal private key
+			u8 my_public_key = power_mod(g, my_private_key, p);
 
-        xil_printf("\r\nOriginal message: %s\r\n", buffer);
-        xil_printf("Switch value: %d\r\n", switches);
-        xil_printf("Key used: %d\r\n", key);
+			// exchange public keys
+			uart_send_byte(my_public_key);
+			u8 their_public_key = uart_receive_byte();
 
-        // Send each character to custom AXI IP and read encrypted output
-        for (int i = 0; i < buffer_index; i++)
-        {
-            // Encrypt with custom XOR IP
-            u8 encrypted_char = encrypt_or_decrypt_byte(buffer[i], key);
-            encoded[i] = encrypted_char;
+			// compute shared secret
+			unsigned long long shared_key = power_mod(their_public_key, my_private_key, p);
+			xil_printf("Secure connection established.\r\n");
 
-            // Send encrypted byte through custom UART TX
-            uart_send_byte(encrypted_char);
+			// begin sending
+			char my_mode = choose_mode();
 
-            // Receive it back through custom UART RX
-            // Requires uart_tx_out_0 physically wired to uart_rx_in_0
-            u8 received_encrypted = uart_receive_byte();
-
-            // Decrypt received byte using same XOR IP
-            u8 decrypted_char = encrypt_or_decrypt_byte(received_encrypted, key);
-
-            xil_printf("char %c -> enc %02x -> recv %02x -> dec %c\r\n",
-                       buffer[i],
-                       encrypted_char,
-                       received_encrypted,
-                       decrypted_char);
-        }
-
-        encoded[buffer_index] = '\0';
-
-        xil_printf("Encoded message: ");
-
-        for (int i = 0; i < buffer_index; i++)
-        {
-            xil_printf("%c", encoded[i]);
-        }
-
-        xil_printf("\r\n\r\n");
+			if (my_mode == 's' || my_mode == 'S')
+			    send_encrypted_message(shared_key);
+			else if (my_mode == 'r' || my_mode == 'R')
+			    receive_encrypted_message(shared_key);
+		}
     }
 }
